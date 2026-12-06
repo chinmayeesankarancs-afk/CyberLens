@@ -63,3 +63,18 @@ Author
 **Chinmayee Sankaran**
 
 Built with ❤️ to learn cybersecurity and create a better browsing experience.
+
+## © Copyright & Usage Restrictions
+
+© 2026 Chinmayee Sankaran. All Rights Reserved.
+
+CyberLens, including its source code, design, UI/UX, features, and documentation, is an original project developed by the author.
+
+**Unauthorized copying, modification, redistribution, republishing, or commercial use of this project, in whole or in part, is strictly prohibited without prior written permission from the author.**
+
+You may view this repository for learning and reference purposes. However, viewing the source code does not grant permission to reuse, reproduce, or distribute any part of the project.
+
+If you wish to use, adapt, or collaborate on CyberLens, please obtain permission from the author first.
+
+**This project is not licensed for public reuse.** All rights are reserved by the author.
+
